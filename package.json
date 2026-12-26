@@ -1,0 +1,32 @@
+{
+  "name": "opencode-websearch-fallback",
+  "version": "1.0.0",
+  "description": "OpenCode websearch plugin that falls back through multiple providers when one fails or returns no results.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "websearch",
+    "fallback",
+    "search"
+  ],
+  "license": "MIT",
+  "author": "vgraph",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vgraph/opencode-websearch-fallback.git"
+  },
+  "homepage": "https://github.com/vgraph/opencode-websearch-fallback#readme",
+  "bugs": {
+    "url": "https://github.com/vgraph/opencode-websearch-fallback/issues"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
